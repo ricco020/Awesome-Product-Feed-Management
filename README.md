@@ -50,6 +50,7 @@ The table below summarizes commercial feed management platforms, sorted in **des
 | **[Shoppingfeed](https://www.shopping-feed.com/)** | **~$5.0M ARR** (Estimated) | Multi-channel product feed syndication and order management platform built for scaling merchants across major global marketplaces. | $399/month (Standard multi-channel tier) | 14-day free trial |
 | **[GoDataFeed](https://www.godatafeed.com/)** | **~$4.0M ARR** (Estimated) | Accessible product feed management software supporting automated feed submissions to major ad channels and shopping marketplaces. | $39/month (Base plan: up to 1,000 SKUs) | 14-day free trial |
 | **[CedCommerce](https://cedcommerce.com/)** | **~$3.5M ARR** (Estimated) | Multi-channel marketplace connector app suite connecting e-commerce platforms (Shopify, WooCommerce, Magento) to global channels. | $19/month (Basic plan; varies per specific marketplace app) | Free plan available (Limited to 100 products & 100 variants/product, 1 marketplace account) |
+| **[FeedRescue](https://feedrescue.hostpilote.com/?ref=gh-awesome-feed-ishan)** | Independent, early-stage (not a platform) | One-off feed checker: flags invalid GTINs, price format, availability and duplicate IDs in CSV, TSV or RSS/Atom XML files up to 10 MB, with a change report. Diagnostic only, no channel syndication. | €39 one-time export of the corrected feed (no subscription) | Free diagnostic, no account |
 
 ---
 
